@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+
+# Built projects stay local; only the reference example is versioned
+/examples/*
+!/examples/infinity-iw-1240/

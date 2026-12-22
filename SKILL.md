@@ -1,6 +1,6 @@
 ---
 name: gdtf-from-manual
-description: Build a complete GDTF 1.2 fixture file (DIN SPEC 15800) from a lighting fixture's documentation — PDF user manual, datasheet, photos, SVG / DWG / DXF dimension drawings, STEP / STL / OBJ models, IES / LDT photometry, xlsx DMX charts, manufacturer zip packs, web pages. Produces description.xml with DMX modes, geometry tree, wiring and connectors, emitters, wheels, plus 3D models at three levels of detail, thumbnail and the packaged .gdtf, with a NOTES.md of sources and hypotheses. Use it whenever someone wants a GDTF, a fixture profile, a fixture type or a personality for a moving head, PAR, LED bar, profile / ellipsoidal, PC, Fresnel, blinder or strobe, or sends a fixture manual or spec sheet and wants the fixture usable in a console or visualiser (grandMA3, Vectorworks, Capture, Eos, MVR), even if they never say "GDTF" — "crée-moi la fiche de ce projecteur", "fais le profil de cette lyre", "voici le manuel du PAR".
+description: 'Fixture builder for stage lighting: turns one light''s documents into a finished .gdtf for grandMA3, Depence, Vectorworks, Capture or Eos. Recognise the request by its shape, in any wording or language: files about a fixture (manual or datasheet PDF, DMX chart xlsx, IES/LDT, STEP model, photos, a folder or zip) + a wish to have it in a console or previz ("build the fixture", "fais la librairie", "fichier d''appareil", lib, personality), or a gdtf-share/maker file that is wrong, outdated or missing modes. Demands like every DMX mode, pixel zones or segments to map, CCT, shutters, photometry, connectors or a 3D model are this job. Any brand or type: moving head, wash, PAR, bar, découpe, blinder, strobe. Load it first, before the pdf or xlsx skills or writing XML by hand. Not for QLC+, MA2 or other formats, writing IES files, GDTF/MVR parsing code, patch lists, spec-sheet comparisons or format questions.'
 ---
 
 # GDTF depuis la documentation d'un projecteur
@@ -116,6 +116,7 @@ Méthodes de calcul (couleurs CIE des émetteurs, macros, flux depuis des lux, f
 `references/colour-and-photometry.md`. Le dossier `examples/infinity-iw-1240/fixture/` est
 un projet complet et réel (lyre wash à 12 pixels, 4 modes, macros, roue virtuelle,
 connectique détaillée) : lis-le dès qu'un cas n'est pas couvert par le gabarit.
+Regarde aussi les autres projets de `examples/`, s'il y en a.
 
 ### 6. Modéliser et comparer aux photos
 

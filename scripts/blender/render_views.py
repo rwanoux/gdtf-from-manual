@@ -80,7 +80,7 @@ def frame(objects, direction):
     lo = Vector([min(p[i] for p in points) for i in range(3)])
     hi = Vector([max(p[i] for p in points) for i in range(3)])
     centre, radius = (lo + hi) / 2, (hi - lo).length / 2
-    return centre, centre + Vector(direction).normalized() * radius * 3.2
+    return centre, centre + Vector(direction).normalized() * radius * 3.8
 
 
 def render(path, objects, direction=(0.9, -1.1, 0.7), size=(800, 800), lens=60, transparent=False):
