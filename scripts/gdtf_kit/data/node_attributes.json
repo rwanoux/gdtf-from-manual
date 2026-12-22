@@ -1,0 +1,1749 @@
+{
+ "GDTF": {
+  "table": 2,
+  "title": "GDTF Node Attributes",
+  "attributes": [
+   {
+    "name": "DataVersion",
+    "type": "UInt.UInt",
+    "default": null
+   }
+  ]
+ },
+ "FixtureType": {
+  "table": 3,
+  "title": "Fixture Type Node Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "ShortName",
+    "type": "String",
+    "default": null
+   },
+   {
+    "name": "LongName",
+    "type": "String",
+    "default": null
+   },
+   {
+    "name": "Manufacturer",
+    "type": "String",
+    "default": null
+   },
+   {
+    "name": "Description",
+    "type": "String",
+    "default": null
+   },
+   {
+    "name": "FixtureTypeID",
+    "type": "GUID",
+    "default": null
+   },
+   {
+    "name": "Thumbnail",
+    "type": "Resource",
+    "default": null
+   },
+   {
+    "name": "ThumbnailOffsetX",
+    "type": "Int",
+    "default": "0"
+   },
+   {
+    "name": "ThumbnailOffsetY",
+    "type": "Int",
+    "default": "0"
+   },
+   {
+    "name": "RefFT",
+    "type": "GUID",
+    "default": null
+   },
+   {
+    "name": "CanHaveChildren",
+    "type": "Enum",
+    "default": "Yes"
+   }
+  ]
+ },
+ "ActivationGroup": {
+  "table": 6,
+  "title": "Activation Group Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   }
+  ]
+ },
+ "FeatureGroup": {
+  "table": 7,
+  "title": "Feature Group Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Pretty",
+    "type": "String",
+    "default": null
+   }
+  ]
+ },
+ "Feature": {
+  "table": 8,
+  "title": "Feature Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   }
+  ]
+ },
+ "Attribute": {
+  "table": 9,
+  "title": "XML Attributes of the Attribute",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Pretty",
+    "type": "String",
+    "default": null
+   },
+   {
+    "name": "ActivationGroup",
+    "type": "Node",
+    "default": null
+   },
+   {
+    "name": "Feature",
+    "type": "Node",
+    "default": null
+   },
+   {
+    "name": "MainAttribute",
+    "type": "Node",
+    "default": null
+   },
+   {
+    "name": "PhysicalUnit",
+    "type": "Enum",
+    "default": "None"
+   },
+   {
+    "name": "Color",
+    "type": "ColorCIE",
+    "default": null
+   }
+  ]
+ },
+ "SubPhysicalUnit": {
+  "table": 10,
+  "title": "XML Attributes of the Subphysical Unit",
+  "attributes": [
+   {
+    "name": "Type",
+    "type": "Enum",
+    "default": null
+   },
+   {
+    "name": "PhysicalUnit",
+    "type": "Enum",
+    "default": "None"
+   },
+   {
+    "name": "PhysicalFrom",
+    "type": "Float",
+    "default": "physical from of the subphysical unit"
+   },
+   {
+    "name": "PhysicalTo",
+    "type": "Float",
+    "default": "physical to of the subphysical unit"
+   }
+  ]
+ },
+ "Wheel": {
+  "table": 11,
+  "title": "Wheel Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   }
+  ]
+ },
+ "Slot": {
+  "table": 12,
+  "title": "Wheel Slot Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Color",
+    "type": "ColorCIE",
+    "default": "{0"
+   },
+   {
+    "name": "Filter",
+    "type": "Node",
+    "default": null
+   },
+   {
+    "name": "MediaFileName",
+    "type": "Resource",
+    "default": "empty"
+   }
+  ]
+ },
+ "Facet": {
+  "table": 13,
+  "title": "Wheel Slot Attributes",
+  "attributes": [
+   {
+    "name": "Color",
+    "type": "ColorCIE",
+    "default": "{0"
+   },
+   {
+    "name": "Rotation",
+    "type": "Rotation",
+    "default": null
+   }
+  ]
+ },
+ "AnimationSystem": {
+  "table": 14,
+  "title": "AnimationSystem Attributes",
+  "attributes": [
+   {
+    "name": "P1",
+    "type": "Array of Float",
+    "default": null
+   },
+   {
+    "name": "P2",
+    "type": "Array of Float",
+    "default": null
+   },
+   {
+    "name": "P3",
+    "type": "Array of Float",
+    "default": null
+   },
+   {
+    "name": "Radius",
+    "type": "Float",
+    "default": null
+   }
+  ]
+ },
+ "Emitter": {
+  "table": 16,
+  "title": "Emitter Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Color",
+    "type": "ColorCIE",
+    "default": null
+   },
+   {
+    "name": "DominantWaveLength",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "DiodePart",
+    "type": "String",
+    "default": null
+   }
+  ]
+ },
+ "Filter": {
+  "table": 17,
+  "title": "Filter Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Color",
+    "type": "ColorCIE",
+    "default": null
+   }
+  ]
+ },
+ "Measurement": {
+  "table": 18,
+  "title": "Measurement Attributes",
+  "attributes": [
+   {
+    "name": "Physical",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "LuminousIntensity",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "Transmission",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "InterpolationTo",
+    "type": "Enum",
+    "default": "Linear"
+   }
+  ]
+ },
+ "MeasurementPoint": {
+  "table": 19,
+  "title": "Measurement Point Attributes",
+  "attributes": [
+   {
+    "name": "WaveLength",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "Energy",
+    "type": "Float",
+    "default": null
+   }
+  ]
+ },
+ "ColorSpace": {
+  "table": 20,
+  "title": "Color Space Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": "Default"
+   },
+   {
+    "name": "Mode",
+    "type": "Enum",
+    "default": "sRGB"
+   },
+   {
+    "name": "Red",
+    "type": "ColorCIE",
+    "default": null
+   },
+   {
+    "name": "Green",
+    "type": "ColorCIE",
+    "default": null
+   },
+   {
+    "name": "Blue",
+    "type": "ColorCIE",
+    "default": null
+   },
+   {
+    "name": "WhitePoint",
+    "type": "ColorCIE",
+    "default": null
+   }
+  ]
+ },
+ "Gamut": {
+  "table": 22,
+  "title": "Gamut Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Points",
+    "type": "Array of ColorCIE",
+    "default": null
+   }
+  ]
+ },
+ "DMXProfile": {
+  "table": 23,
+  "title": "DMX Profile Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   }
+  ]
+ },
+ "Point": {
+  "table": 24,
+  "title": "Point Attributes",
+  "attributes": [
+   {
+    "name": "DMXPercentage",
+    "type": "Float",
+    "default": "0"
+   },
+   {
+    "name": "CFC0",
+    "type": "Float",
+    "default": "0"
+   },
+   {
+    "name": "CFC1",
+    "type": "Float",
+    "default": "0"
+   },
+   {
+    "name": "CFC2",
+    "type": "Float",
+    "default": "0"
+   },
+   {
+    "name": "CFC3",
+    "type": "Float",
+    "default": "0"
+   }
+  ]
+ },
+ "CRIGroup": {
+  "table": 25,
+  "title": "CRI Group Attributes",
+  "attributes": [
+   {
+    "name": "ColorTemperature",
+    "type": "Float",
+    "default": "6000"
+   }
+  ]
+ },
+ "CRI": {
+  "table": 26,
+  "title": "CRI Attributes",
+  "attributes": [
+   {
+    "name": "CES",
+    "type": "Enum",
+    "default": "CES01"
+   },
+   {
+    "name": "ColorRenderingIndex",
+    "type": "UInt",
+    "default": "100"
+   }
+  ]
+ },
+ "Connector": {
+  "table": 27,
+  "title": "Connector Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Type",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "DMXBreak",
+    "type": "Uint",
+    "default": null
+   },
+   {
+    "name": "Gender",
+    "type": "Int",
+    "default": "0"
+   },
+   {
+    "name": "Length",
+    "type": "Float",
+    "default": "0"
+   }
+  ]
+ },
+ "OperatingTemperature": {
+  "table": 29,
+  "title": "Operating Temperature Attributes",
+  "attributes": [
+   {
+    "name": "Low",
+    "type": "Float",
+    "default": "0"
+   },
+   {
+    "name": "High",
+    "type": "Float",
+    "default": "40"
+   }
+  ]
+ },
+ "Weight": {
+  "table": 30,
+  "title": "Weight Attributes",
+  "attributes": [
+   {
+    "name": "Value",
+    "type": "Float",
+    "default": "0"
+   }
+  ]
+ },
+ "LegHeight": {
+  "table": 31,
+  "title": "Leg Height Attributes",
+  "attributes": [
+   {
+    "name": "Value",
+    "type": "Float",
+    "default": "0"
+   }
+  ]
+ },
+ "Model": {
+  "table": 32,
+  "title": "Model Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Length",
+    "type": "Float",
+    "default": "0"
+   },
+   {
+    "name": "Width",
+    "type": "Float",
+    "default": "0"
+   },
+   {
+    "name": "Height",
+    "type": "Float",
+    "default": "0"
+   },
+   {
+    "name": "PrimitiveType",
+    "type": "Enum",
+    "default": "Undefined"
+   },
+   {
+    "name": "File",
+    "type": "Resource",
+    "default": null
+   },
+   {
+    "name": "SVGOffsetX",
+    "type": "Float",
+    "default": "0"
+   },
+   {
+    "name": "SVGOffsetY",
+    "type": "Float",
+    "default": "0"
+   },
+   {
+    "name": "SVGSideOffsetX",
+    "type": "Float",
+    "default": "0"
+   },
+   {
+    "name": "SVGSideOffsetY",
+    "type": "Float",
+    "default": "0"
+   },
+   {
+    "name": "SVGFrontOffsetX",
+    "type": "Float",
+    "default": "0"
+   },
+   {
+    "name": "SVGFrontOffsetY",
+    "type": "Float",
+    "default": "0"
+   }
+  ]
+ },
+ "Geometry": {
+  "table": 35,
+  "title": "Geometry Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Model",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Position",
+    "type": "Matrix",
+    "default": "Identity Matrix"
+   }
+  ]
+ },
+ "Axis": {
+  "table": 36,
+  "title": "Axis Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Model",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Position",
+    "type": "Matrix",
+    "default": "Identity Matrix"
+   }
+  ]
+ },
+ "FilterBeam": {
+  "table": 37,
+  "title": "Beam Filter Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Model",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Position",
+    "type": "Matrix",
+    "default": "Identity Matrix"
+   }
+  ]
+ },
+ "FilterColor": {
+  "table": 38,
+  "title": "Color Filter Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Model",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Position",
+    "type": "Matrix",
+    "default": "Identity Matrix"
+   }
+  ]
+ },
+ "FilterGobo": {
+  "table": 39,
+  "title": "Gobo Filter Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Model",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Position",
+    "type": "Matrix",
+    "default": "Identity Matrix"
+   }
+  ]
+ },
+ "FilterShaper": {
+  "table": 40,
+  "title": "Shaper Filter Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Model",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Position",
+    "type": "Matrix",
+    "default": "Identity Matrix"
+   }
+  ]
+ },
+ "Beam": {
+  "table": 41,
+  "title": "Beam Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Model",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Position",
+    "type": "Matrix",
+    "default": "Identity Matrix"
+   },
+   {
+    "name": "LampType",
+    "type": "Enum",
+    "default": "Discharge"
+   },
+   {
+    "name": "PowerConsumption",
+    "type": "Float",
+    "default": "1000"
+   },
+   {
+    "name": "LuminousFlux",
+    "type": "Float",
+    "default": "10000"
+   },
+   {
+    "name": "ColorTemperature",
+    "type": "Float",
+    "default": "6000"
+   },
+   {
+    "name": "BeamAngle",
+    "type": "Float",
+    "default": "25"
+   },
+   {
+    "name": "FieldAngle",
+    "type": "Float",
+    "default": "25"
+   },
+   {
+    "name": "ThrowRatio",
+    "type": "Float",
+    "default": "1"
+   },
+   {
+    "name": "RectangleRatio",
+    "type": "Float",
+    "default": "1"
+   },
+   {
+    "name": "BeamRadius",
+    "type": "Float",
+    "default": "0"
+   },
+   {
+    "name": "BeamType",
+    "type": "Enum",
+    "default": "Wash"
+   },
+   {
+    "name": "ColorRenderingIndex",
+    "type": "Uint",
+    "default": "100"
+   },
+   {
+    "name": "EmitterSpectrum",
+    "type": "Node",
+    "default": "spectrum is a Black-Body with the defined ColorTemperature"
+   }
+  ]
+ },
+ "MediaServerLayer": {
+  "table": 42,
+  "title": "Media Server Layer Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Model",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Position",
+    "type": "Matrix",
+    "default": "Identity Matrix"
+   }
+  ]
+ },
+ "MediaServerCamera": {
+  "table": 43,
+  "title": "Media Server Camera Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Model",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Position",
+    "type": "Matrix",
+    "default": "Identity Matrix"
+   }
+  ]
+ },
+ "MediaServerMaster": {
+  "table": 44,
+  "title": "Media Server Master Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Model",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Position",
+    "type": "Matrix",
+    "default": "Identity Matrix"
+   }
+  ]
+ },
+ "Display": {
+  "table": 45,
+  "title": "Display Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Model",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Position",
+    "type": "Matrix",
+    "default": "Identity Matrix"
+   },
+   {
+    "name": "Texture",
+    "type": "Resource",
+    "default": null
+   }
+  ]
+ },
+ "Laser": {
+  "table": 46,
+  "title": "Laser Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Model",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Position",
+    "type": "Matrix",
+    "default": "Identity Matrix"
+   },
+   {
+    "name": "ColorType",
+    "type": "Enum",
+    "default": "RGB"
+   },
+   {
+    "name": "Color",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "OutputStrength",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "Emitter",
+    "type": "Node",
+    "default": null
+   },
+   {
+    "name": "BeamDiameter",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "BeamDivergenceMin",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "BeamDivergenceMax",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "ScanAnglePan",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "ScanAngleTilt",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "ScanSpeed",
+    "type": "Float",
+    "default": null
+   }
+  ]
+ },
+ "Protocol": {
+  "table": 47,
+  "title": "Protocol attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "String",
+    "default": null
+   }
+  ]
+ },
+ "GeometryReference": {
+  "table": 48,
+  "title": "Geometry Reference Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Position",
+    "type": "Matrix",
+    "default": "Identity Matrix"
+   },
+   {
+    "name": "Geometry",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Model",
+    "type": "Name",
+    "default": null
+   }
+  ]
+ },
+ "Break": {
+  "table": 49,
+  "title": "Break Attributes",
+  "attributes": [
+   {
+    "name": "DMXOffset",
+    "type": "DMXAddress",
+    "default": "1 (Means no offset for the corresponding DMX Channel)"
+   },
+   {
+    "name": "DMXBreak",
+    "type": "Uint",
+    "default": "1"
+   }
+  ]
+ },
+ "WiringObject": {
+  "table": 50,
+  "title": "Wiring Object Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Model",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "ConnectorType",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Position",
+    "type": "Matrix",
+    "default": "Identity Matrix"
+   },
+   {
+    "name": "ComponentType",
+    "type": "Enum",
+    "default": null
+   },
+   {
+    "name": "SignalType",
+    "type": "String",
+    "default": null
+   },
+   {
+    "name": "PinCount",
+    "type": "Int",
+    "default": null
+   },
+   {
+    "name": "ElectricalPayLoad",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "VoltageRangeMax",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "VoltageRangeMin",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "FrequencyRangeMax",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "FrequencyRangeMin",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "MaxPayLoad",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "Voltage",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "SignalLayer",
+    "type": "Integer",
+    "default": null
+   },
+   {
+    "name": "CosPhi",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "FuseCurrent",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "FuseRating",
+    "type": "Enum",
+    "default": null
+   },
+   {
+    "name": "Orientation",
+    "type": "Enum",
+    "default": null
+   },
+   {
+    "name": "WireGroup",
+    "type": "String",
+    "default": null
+   }
+  ]
+ },
+ "PinPatch": {
+  "table": 51,
+  "title": "Pin Patch Attributes",
+  "attributes": [
+   {
+    "name": "ToWiringObject",
+    "type": "Node",
+    "default": null
+   },
+   {
+    "name": "FromPin",
+    "type": "Int",
+    "default": null
+   },
+   {
+    "name": "ToPin",
+    "type": "Int",
+    "default": null
+   }
+  ]
+ },
+ "Inventory": {
+  "table": 52,
+  "title": "Inventory Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Model",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Position",
+    "type": "Matrix",
+    "default": "Identity Matrix"
+   },
+   {
+    "name": "Count",
+    "type": "Int",
+    "default": "count for new objects"
+   }
+  ]
+ },
+ "Structure": {
+  "table": 53,
+  "title": "Structure Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Model",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Position",
+    "type": "Matrix",
+    "default": "Identity Matrix"
+   },
+   {
+    "name": "LinkedGeometry",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "StructureType",
+    "type": "Enum",
+    "default": null
+   },
+   {
+    "name": "CrossSectionType",
+    "type": "Enum",
+    "default": null
+   },
+   {
+    "name": "CrossSectionHeight",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "CrossSectionWallThickness",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "TrussCrossSection",
+    "type": "String",
+    "default": null
+   }
+  ]
+ },
+ "Support": {
+  "table": 54,
+  "title": "Support Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Model",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Position",
+    "type": "Matrix",
+    "default": "Identity Matrix"
+   },
+   {
+    "name": "SupportType",
+    "type": "Enum",
+    "default": null
+   },
+   {
+    "name": "RopeCrossSection",
+    "type": "String",
+    "default": null
+   },
+   {
+    "name": "RopeOffset",
+    "type": "Vector3",
+    "default": null
+   },
+   {
+    "name": "CapacityX",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "CapacityY",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "CapacityZ",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "CapacityXX",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "CapacityYY",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "CapacityZZ",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "ResistanceX",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "ResistanceY",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "ResistanceZ",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "ResistanceXX",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "ResistanceYY",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "ResistanceZZ",
+    "type": "Float",
+    "default": null
+   }
+  ]
+ },
+ "Magnet": {
+  "table": 55,
+  "title": "Magnet Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Model",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Position",
+    "type": "Matrix",
+    "default": "Identity Matrix"
+   }
+  ]
+ },
+ "DMXMode": {
+  "table": 56,
+  "title": "DMX Mode Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Description",
+    "type": "String",
+    "default": null
+   },
+   {
+    "name": "Geometry",
+    "type": "Name",
+    "default": null
+   }
+  ]
+ },
+ "DMXChannel": {
+  "table": 58,
+  "title": "DMX Channel Attributes",
+  "attributes": [
+   {
+    "name": "DMXBreak",
+    "type": "Int",
+    "default": "1"
+   },
+   {
+    "name": "Offset",
+    "type": "Array of Int",
+    "default": "None"
+   },
+   {
+    "name": "InitialFunction",
+    "type": "Node",
+    "default": "for this DMXChannel"
+   },
+   {
+    "name": "Highlight",
+    "type": "DMXValue",
+    "default": "None"
+   },
+   {
+    "name": "Geometry",
+    "type": "Name",
+    "default": null
+   }
+  ]
+ },
+ "LogicalChannel": {
+  "table": 59,
+  "title": "Logical Channel Attributes",
+  "attributes": [
+   {
+    "name": "Attribute",
+    "type": "Node",
+    "default": null
+   },
+   {
+    "name": "Snap",
+    "type": "Enum",
+    "default": "No"
+   },
+   {
+    "name": "Master",
+    "type": "Enum",
+    "default": "None"
+   },
+   {
+    "name": "MibFade",
+    "type": "Float",
+    "default": "0"
+   },
+   {
+    "name": "DMXChangeTimeLimit",
+    "type": "Float",
+    "default": "0"
+   }
+  ]
+ },
+ "ChannelFunction": {
+  "table": 60,
+  "title": "Channel Function Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": "Name of attribute and number of channel function"
+   },
+   {
+    "name": "Attribute",
+    "type": "Node",
+    "default": "NoFeature"
+   },
+   {
+    "name": "OriginalAttribute",
+    "type": "String",
+    "default": "empty"
+   },
+   {
+    "name": "DMXFrom",
+    "type": "DMXValue",
+    "default": "0/1"
+   },
+   {
+    "name": "Default",
+    "type": "DMXValue",
+    "default": "DMX value of channel function when activated by the control system"
+   },
+   {
+    "name": "PhysicalFrom",
+    "type": "Float",
+    "default": "0"
+   },
+   {
+    "name": "PhysicalTo",
+    "type": "Float",
+    "default": "1"
+   },
+   {
+    "name": "RealFade",
+    "type": "Float",
+    "default": "0"
+   },
+   {
+    "name": "RealAcceleration",
+    "type": "Float",
+    "default": "0"
+   },
+   {
+    "name": "Wheel",
+    "type": "Node",
+    "default": null
+   },
+   {
+    "name": "Emitter",
+    "type": "Node",
+    "default": null
+   },
+   {
+    "name": "Filter",
+    "type": "Node",
+    "default": null
+   },
+   {
+    "name": "ColorSpace",
+    "type": "Node",
+    "default": null
+   },
+   {
+    "name": "Gamut",
+    "type": "Node",
+    "default": null
+   },
+   {
+    "name": "ModeMaster",
+    "type": "Node",
+    "default": null
+   },
+   {
+    "name": "ModeFrom",
+    "type": "DMXValue",
+    "default": "0/1"
+   },
+   {
+    "name": "ModeTo",
+    "type": "DMXValue",
+    "default": "0/1"
+   },
+   {
+    "name": "DMXProfile",
+    "type": "Node",
+    "default": null
+   },
+   {
+    "name": "Min",
+    "type": "Float",
+    "default": "Value from PhysicalFrom"
+   },
+   {
+    "name": "Max",
+    "type": "Float",
+    "default": "Value from PhysicalTo"
+   },
+   {
+    "name": "CustomName",
+    "type": "String",
+    "default": "Node Name of the Channel function Example: Head_Dimmer"
+   }
+  ]
+ },
+ "ChannelSet": {
+  "table": 61,
+  "title": "Channel Set Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": "Empty"
+   },
+   {
+    "name": "DMXFrom",
+    "type": "DMXValue",
+    "default": "0/1"
+   },
+   {
+    "name": "PhysicalFrom",
+    "type": "Float",
+    "default": "the PhysicalFrom from the parent channel function"
+   },
+   {
+    "name": "PhysicalTo",
+    "type": "Float",
+    "default": "the PhysicalTo from the parent channel function"
+   },
+   {
+    "name": "WheelSlotIndex",
+    "type": "Int",
+    "default": null
+   }
+  ]
+ },
+ "SubChannelSet": {
+  "table": 62,
+  "title": "Sub Channel Set Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": "Empty"
+   },
+   {
+    "name": "PhysicalFrom",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "PhysicalTo",
+    "type": "Float",
+    "default": null
+   },
+   {
+    "name": "SubPhysicalUnit",
+    "type": "Node",
+    "default": null
+   },
+   {
+    "name": "DMXProfile",
+    "type": "Node",
+    "default": null
+   }
+  ]
+ },
+ "Relation": {
+  "table": 63,
+  "title": "Relation Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "Master",
+    "type": "Node",
+    "default": null
+   },
+   {
+    "name": "Follower",
+    "type": "Node",
+    "default": null
+   },
+   {
+    "name": "Type",
+    "type": "Enum",
+    "default": null
+   }
+  ]
+ },
+ "FTMacro": {
+  "table": 64,
+  "title": "Macro Attributes",
+  "attributes": [
+   {
+    "name": "Name",
+    "type": "Name",
+    "default": null
+   },
+   {
+    "name": "ChannelFunction",
+    "type": "Node",
+    "default": null
+   }
+  ]
+ },
+ "MacroDMXStep": {
+  "table": 66,
+  "title": "Macro DMX Step Attributes",
+  "attributes": [
+   {
+    "name": "Duration",
+    "type": "Float",
+    "default": "1"
+   }
+  ]
+ },
+ "MacroDMXValue": {
+  "table": 67,
+  "title": "DMX Value Attributes",
+  "attributes": [
+   {
+    "name": "Value",
+    "type": "DMXValue",
+    "default": null
+   },
+   {
+    "name": "DMXChannel",
+    "type": "Node",
+    "default": null
+   }
+  ]
+ },
+ "Revision": {
+  "table": 68,
+  "title": "Revision Attributes",
+  "attributes": [
+   {
+    "name": "Text",
+    "type": "String",
+    "default": "empty"
+   },
+   {
+    "name": "Date",
+    "type": "Date",
+    "default": null
+   },
+   {
+    "name": "UserID",
+    "type": "Uint",
+    "default": "0"
+   },
+   {
+    "name": "ModifiedBy",
+    "type": "String",
+    "default": "empty"
+   }
+  ]
+ },
+ "FTRDM": {
+  "table": 70,
+  "title": "RDM Attributes",
+  "attributes": [
+   {
+    "name": "ManufacturerID",
+    "type": "Hex",
+    "default": null
+   },
+   {
+    "name": "DeviceModelID",
+    "type": "Hex",
+    "default": null
+   }
+  ]
+ },
+ "SoftwareVersionID": {
+  "table": 71,
+  "title": "SoftwareVersionID",
+  "attributes": [
+   {
+    "name": "Value",
+    "type": "Hex",
+    "default": null
+   }
+  ]
+ },
+ "DMXPersonality": {
+  "table": 72,
+  "title": "DMXPersonality",
+  "attributes": [
+   {
+    "name": "Value",
+    "type": "Hex",
+    "default": null
+   },
+   {
+    "name": "DMXMode",
+    "type": "Name",
+    "default": null
+   }
+  ]
+ },
+ "Map": {
+  "table": 73,
+  "title": "Map Attributes",
+  "attributes": [
+   {
+    "name": "Key",
+    "type": "Uint",
+    "default": null
+   },
+   {
+    "name": "Value",
+    "type": "Uint",
+    "default": null
+   }
+  ]
+ }
+}

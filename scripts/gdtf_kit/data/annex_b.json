@@ -1,0 +1,2314 @@
+{
+ "activation_groups": [
+  "PanTilt",
+  "XYZ",
+  "Rot_XYZ",
+  "Scale_XYZ",
+  "ColorRGB",
+  "ColorHSB",
+  "ColorCIE",
+  "ColorIndirect",
+  "Gobo(n)",
+  "Gobo(n)Pos",
+  "AnimationWheel(n)",
+  "AnimationWheel(n)Pos",
+  "AnimationSystem(n)",
+  "AnimationSystem(n)Pos",
+  "Prism",
+  "BeamShaper",
+  "Shaper"
+ ],
+ "feature_groups": {
+  "Dimmer": {
+   "pretty": "Dimmer",
+   "features": [
+    "Dimmer"
+   ]
+  },
+  "Position": {
+   "pretty": "Position",
+   "features": [
+    "PanTilt",
+    "XYZ",
+    "Rotation",
+    "Scale"
+   ]
+  },
+  "Gobo": {
+   "pretty": "Gobo",
+   "features": [
+    "Gobo",
+    "Media"
+   ]
+  },
+  "Color": {
+   "pretty": "Color",
+   "features": [
+    "Color",
+    "RGB",
+    "HSB",
+    "CIE",
+    "Indirect",
+    "ColorCorrection",
+    "HSBC_Shift",
+    "ColorKey"
+   ]
+  },
+  "Beam": {
+   "pretty": "Beam",
+   "features": [
+    "Beam"
+   ]
+  },
+  "Focus": {
+   "pretty": "Focus",
+   "features": [
+    "Focus"
+   ]
+  },
+  "Control": {
+   "pretty": "Control",
+   "features": [
+    "Control"
+   ]
+  },
+  "Shapers": {
+   "pretty": "Shapers",
+   "features": [
+    "Shapers"
+   ]
+  },
+  "Video": {
+   "pretty": "Video",
+   "features": [
+    "Video"
+   ]
+  }
+ },
+ "attributes": {
+  "Dimmer": {
+   "Pretty": "Dim",
+   "ActivationGroup": null,
+   "Feature": "Dimmer.Dimmer",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Pan": {
+   "Pretty": "P",
+   "ActivationGroup": "PanTilt",
+   "Feature": "Position.PanTilt",
+   "MainAttribute": null,
+   "PhysicalUnit": "Angle",
+   "Color": null
+  },
+  "Tilt": {
+   "Pretty": "T",
+   "ActivationGroup": "PanTilt",
+   "Feature": "Position.PanTilt",
+   "MainAttribute": null,
+   "PhysicalUnit": "Angle",
+   "Color": null
+  },
+  "PanRotate": {
+   "Pretty": "P Rotate",
+   "ActivationGroup": null,
+   "Feature": "Position.PanTilt",
+   "MainAttribute": null,
+   "PhysicalUnit": "AngularSpeed",
+   "Color": null
+  },
+  "TiltRotate": {
+   "Pretty": "T Rotate",
+   "ActivationGroup": null,
+   "Feature": "Position.PanTilt",
+   "MainAttribute": null,
+   "PhysicalUnit": "AngularSpeed",
+   "Color": null
+  },
+  "PositionEffect": {
+   "Pretty": "Pos FX",
+   "ActivationGroup": null,
+   "Feature": "Position.PanTilt",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "PositionEffectRate": {
+   "Pretty": "Pos FX Rate",
+   "ActivationGroup": null,
+   "Feature": "Position.PanTilt",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "PositionEffectFade": {
+   "Pretty": "Pos FX Fade",
+   "ActivationGroup": null,
+   "Feature": "Position.PanTilt",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "XYZ_X": {
+   "Pretty": "X",
+   "ActivationGroup": "XYZ",
+   "Feature": "Position.XYZ",
+   "MainAttribute": null,
+   "PhysicalUnit": "Length",
+   "Color": null
+  },
+  "XYZ_Y": {
+   "Pretty": "Y",
+   "ActivationGroup": "XYZ",
+   "Feature": "Position.XYZ",
+   "MainAttribute": null,
+   "PhysicalUnit": "Length",
+   "Color": null
+  },
+  "Rot_X": {
+   "Pretty": "Rot X",
+   "ActivationGroup": "Rot_XYZ",
+   "Feature": "Position.Rotation",
+   "MainAttribute": null,
+   "PhysicalUnit": "Angle",
+   "Color": null
+  },
+  "Rot_Y": {
+   "Pretty": "Rot Y",
+   "ActivationGroup": "Rot_XYZ",
+   "Feature": "Position.Rotation",
+   "MainAttribute": null,
+   "PhysicalUnit": "Angle",
+   "Color": null
+  },
+  "Rot_Z": {
+   "Pretty": "Rot Z",
+   "ActivationGroup": "Rot_XYZ",
+   "Feature": "Position.Rotation",
+   "MainAttribute": null,
+   "PhysicalUnit": "Angle",
+   "Color": null
+  },
+  "Scale_X": {
+   "Pretty": "Scale X",
+   "ActivationGroup": "Scale_XYZ",
+   "Feature": "Position.Scale",
+   "MainAttribute": null,
+   "PhysicalUnit": "Percent",
+   "Color": null
+  },
+  "Scale_Y": {
+   "Pretty": "Scale Y",
+   "ActivationGroup": "Scale_XYZ",
+   "Feature": "Position.Scale",
+   "MainAttribute": null,
+   "PhysicalUnit": "Percent",
+   "Color": null
+  },
+  "Scale_Z": {
+   "Pretty": "Scale Z",
+   "ActivationGroup": "Scale_XYZ",
+   "Feature": "Position.Scale",
+   "MainAttribute": null,
+   "PhysicalUnit": "Percent",
+   "Color": null
+  },
+  "Scale_XYZ": {
+   "Pretty": "Scale XYZ",
+   "ActivationGroup": "Scale_XYZ",
+   "Feature": "Position.Scale",
+   "MainAttribute": null,
+   "PhysicalUnit": "Percent",
+   "Color": null
+  },
+  "Gobo(n)": {
+   "Pretty": "G(n)",
+   "ActivationGroup": "Gobo(n)",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Gobo(n)SelectSpin": {
+   "Pretty": "Select Spin",
+   "ActivationGroup": "Gobo(n)",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "Gobo(n)",
+   "PhysicalUnit": "AngularSpeed",
+   "Color": null
+  },
+  "Gobo(n)SelectShake": {
+   "Pretty": "Select Shake",
+   "ActivationGroup": "Gobo(n)",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "Gobo(n)",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "Gobo(n)SelectEffects": {
+   "Pretty": "Select Effects",
+   "ActivationGroup": "Gobo(n)",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "Gobo(n)",
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Gobo(n)WheelIndex": {
+   "Pretty": "Wheel Index",
+   "ActivationGroup": "Gobo(n)",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "Gobo(n)",
+   "PhysicalUnit": "Angle",
+   "Color": null
+  },
+  "Gobo(n)WheelSpin": {
+   "Pretty": "Wheel Spin",
+   "ActivationGroup": "Gobo(n)",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "Gobo(n)",
+   "PhysicalUnit": "AngularSpeed",
+   "Color": null
+  },
+  "Gobo(n)WheelShake": {
+   "Pretty": "Wheel Shake",
+   "ActivationGroup": "Gobo(n)",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "Gobo(n)",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "Gobo(n)WheelRandom": {
+   "Pretty": "Wheel Random",
+   "ActivationGroup": "Gobo(n)",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "Gobo(n)",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "Gobo(n)WheelAudio": {
+   "Pretty": "Wheel Audio",
+   "ActivationGroup": "Gobo(n)",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "Gobo(n)",
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Gobo(n)Pos": {
+   "Pretty": "G(n) &lt;&gt;",
+   "ActivationGroup": "Gobo(n)Pos",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": null,
+   "PhysicalUnit": "Angle",
+   "Color": null
+  },
+  "Gobo(n)PosRotate": {
+   "Pretty": "Rotate",
+   "ActivationGroup": "Gobo(n)Pos",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "Gobo(n)Pos",
+   "PhysicalUnit": "AngularSpeed",
+   "Color": null
+  },
+  "Gobo(n)PosShake": {
+   "Pretty": "Shake",
+   "ActivationGroup": "Gobo(n)Pos",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "Gobo(n)Pos",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "AnimationWheel(n)": {
+   "Pretty": "Anim(n)",
+   "ActivationGroup": "AnimationWheel(n)",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "AnimationWheel(n)Audio": {
+   "Pretty": "Anim Audio",
+   "ActivationGroup": "AnimationWheel(n)",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "AnimationWheel(n)",
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "AnimationWheel(n)Macro": {
+   "Pretty": "Anim FX",
+   "ActivationGroup": "AnimationWheel(n)",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "AnimationWheel(n)",
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "AnimationWheel(n)Random": {
+   "Pretty": "Anim Random",
+   "ActivationGroup": "AnimationWheel(n)",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "AnimationWheel(n)",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "AnimationWheel(n)SelectEffects": {
+   "Pretty": "Anim Select FX",
+   "ActivationGroup": "AnimationWheel(n)",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "AnimationWheel(n)",
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "AnimationWheel(n)SelectShake": {
+   "Pretty": "Anim Select Shake",
+   "ActivationGroup": "AnimationWheel(n)",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "AnimationWheel(n)",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "AnimationWheel(n)SelectSpin": {
+   "Pretty": "Anim Select Spin",
+   "ActivationGroup": "AnimationWheel(n)",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "AnimationWheel(n)",
+   "PhysicalUnit": "AngularSpeed",
+   "Color": null
+  },
+  "AnimationWheel(n)Pos": {
+   "Pretty": "Anim Pos",
+   "ActivationGroup": "AnimationWheel(n)Pos",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": null,
+   "PhysicalUnit": "Angle",
+   "Color": null
+  },
+  "AnimationWheel(n)PosRotate": {
+   "Pretty": "Anim Rotate",
+   "ActivationGroup": "AnimationWheel(n)Pos",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "AnimationWheel(n)Pos",
+   "PhysicalUnit": "AngularSpeed",
+   "Color": null
+  },
+  "AnimationWheel(n)PosShake": {
+   "Pretty": "Anim Shake",
+   "ActivationGroup": "AnimationWheel(n)Pos",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "AnimationWheel(n)Pos",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "AnimationSystem(n)": {
+   "Pretty": "Anim System",
+   "ActivationGroup": "AnimationSystem(n)",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": null,
+   "PhysicalUnit": "Percent",
+   "Color": null
+  },
+  "AnimationSystem(n)Ramp": {
+   "Pretty": "Anim System Ramp",
+   "ActivationGroup": "AnimationSystem(n)",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "AnimationSystem(n)",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "AnimationSystem(n)Shake": {
+   "Pretty": null,
+   "ActivationGroup": "AnimationSystem(n)",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "AnimationSystem(n)",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "AnimationSystem(n)Audio": {
+   "Pretty": null,
+   "ActivationGroup": "AnimationSystem(n)",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "AnimationSystem(n)",
+   "PhysicalUnit": "None",
+   "Color": null
+  },
+  "AnimationSystem(n)Random": {
+   "Pretty": null,
+   "ActivationGroup": "AnimationSystem(n)",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "AnimationSystem(n)",
+   "PhysicalUnit": "None",
+   "Color": null
+  },
+  "AnimationSystem(n)Pos": {
+   "Pretty": "Anim System Pos",
+   "ActivationGroup": "AnimationSystem(n)Pos",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": null,
+   "PhysicalUnit": "Angle",
+   "Color": null
+  },
+  "AnimationSystem(n)PosRotate": {
+   "Pretty": "Anim System Rotate",
+   "ActivationGroup": "AnimationSystem(n)Pos",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "AnimationSystem(n)Pos",
+   "PhysicalUnit": "AngularSpeed",
+   "Color": null
+  },
+  "AnimationSystem(n)PosShake": {
+   "Pretty": "Anim System Shake",
+   "ActivationGroup": "AnimationSystem(n)Pos",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "AnimationSystem(n)Pos",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "AnimationSystem(n)PosRandom": {
+   "Pretty": "Anim System Rot Random",
+   "ActivationGroup": "AnimationSystem(n)Pos",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "AnimationSystem(n)Pos",
+   "PhysicalUnit": "None",
+   "Color": null
+  },
+  "AnimationSystem(n)PosAudio": {
+   "Pretty": "Anim System Rot Audio",
+   "ActivationGroup": "AnimationSystem(n)Pos",
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": "AnimationSystem(n)Pos",
+   "PhysicalUnit": "None",
+   "Color": null
+  },
+  "AnimationSystem(n)Macro": {
+   "Pretty": "Anim System Macro",
+   "ActivationGroup": null,
+   "Feature": "Gobo.Gobo",
+   "MainAttribute": null,
+   "PhysicalUnit": "None",
+   "Color": null
+  },
+  "MediaFolder(n)": {
+   "Pretty": "Media Folder(n)",
+   "ActivationGroup": null,
+   "Feature": "Gobo.Media",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "MediaContent(n)": {
+   "Pretty": "Media Content(n)",
+   "ActivationGroup": null,
+   "Feature": "Gobo.Media",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ModelFolder(n)": {
+   "Pretty": "Model Folder(n)",
+   "ActivationGroup": null,
+   "Feature": "Gobo.Media",
+   "MainAttribute": null,
+   "PhysicalUnit": "None",
+   "Color": null
+  },
+  "ModelContent(n)": {
+   "Pretty": "Model Content(n)",
+   "ActivationGroup": null,
+   "Feature": "Gobo.Media",
+   "MainAttribute": null,
+   "PhysicalUnit": "None",
+   "Color": null
+  },
+  "Playmode": {
+   "Pretty": "Playmode",
+   "ActivationGroup": null,
+   "Feature": "Gobo.Media",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "PlayBegin": {
+   "Pretty": "Play Begin",
+   "ActivationGroup": null,
+   "Feature": "Gobo.Media",
+   "MainAttribute": null,
+   "PhysicalUnit": "Time",
+   "Color": null
+  },
+  "PlayEnd": {
+   "Pretty": "Play End",
+   "ActivationGroup": null,
+   "Feature": "Gobo.Media",
+   "MainAttribute": null,
+   "PhysicalUnit": "Time",
+   "Color": null
+  },
+  "PlaySpeed": {
+   "Pretty": "Play Speed",
+   "ActivationGroup": null,
+   "Feature": "Gobo.Media",
+   "MainAttribute": null,
+   "PhysicalUnit": "Percent",
+   "Color": null
+  },
+  "ColorEffects(n)": {
+   "Pretty": "Color FX(n)",
+   "ActivationGroup": null,
+   "Feature": "Color.Color",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Color(n)": {
+   "Pretty": "C(n)",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.Color",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Color(n)WheelIndex": {
+   "Pretty": "Wheel Index",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.Color",
+   "MainAttribute": "Color(n)",
+   "PhysicalUnit": "Angle",
+   "Color": null
+  },
+  "Color(n)WheelSpin": {
+   "Pretty": "Wheel Spin",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.Color",
+   "MainAttribute": "Color(n)",
+   "PhysicalUnit": "AngularSpeed",
+   "Color": null
+  },
+  "Color(n)WheelRandom": {
+   "Pretty": "Wheel Random",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.Color",
+   "MainAttribute": "Color(n)",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "Color(n)WheelAudio": {
+   "Pretty": "Wheel Audio",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.Color",
+   "MainAttribute": "Color(n)",
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ColorAdd_R": {
+   "Pretty": "R",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.RGB",
+   "MainAttribute": null,
+   "PhysicalUnit": "ColorComponent",
+   "Color": "0.64,0.33,21.3"
+  },
+  "ColorAdd_G": {
+   "Pretty": "G",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.RGB",
+   "MainAttribute": null,
+   "PhysicalUnit": "ColorComponent",
+   "Color": "0.3,0.6,71.5"
+  },
+  "ColorAdd_B": {
+   "Pretty": "B",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.RGB",
+   "MainAttribute": null,
+   "PhysicalUnit": "ColorComponent",
+   "Color": "0.15,0.06,7.2"
+  },
+  "ColorAdd_C": {
+   "Pretty": "C",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.RGB",
+   "MainAttribute": null,
+   "PhysicalUnit": "ColorComponent",
+   "Color": "0.225,0.329,78.7"
+  },
+  "ColorAdd_M": {
+   "Pretty": "M",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.RGB",
+   "MainAttribute": null,
+   "PhysicalUnit": "ColorComponent",
+   "Color": "0.321,0.154,28.5"
+  },
+  "ColorAdd_Y": {
+   "Pretty": "Y",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.RGB",
+   "MainAttribute": null,
+   "PhysicalUnit": "ColorComponent",
+   "Color": "0.419,0.505,92.8"
+  },
+  "ColorAdd_RY": {
+   "Pretty": "Amber",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.RGB",
+   "MainAttribute": null,
+   "PhysicalUnit": "ColorComponent",
+   "Color": "0.477,0.460,57.0"
+  },
+  "ColorAdd_GY": {
+   "Pretty": "Lime",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.RGB",
+   "MainAttribute": null,
+   "PhysicalUnit": "ColorComponent",
+   "Color": "0.372,0.543,82.1"
+  },
+  "ColorAdd_GC": {
+   "Pretty": "Blue-Green",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.RGB",
+   "MainAttribute": null,
+   "PhysicalUnit": "ColorComponent",
+   "Color": "0.250,0.419,75.1"
+  },
+  "ColorAdd_BC": {
+   "Pretty": "Light-Blue ",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.RGB",
+   "MainAttribute": null,
+   "PhysicalUnit": "ColorComponent",
+   "Color": "0.200,0.239,43.0"
+  },
+  "ColorAdd_BM": {
+   "Pretty": "Purple",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.RGB",
+   "MainAttribute": null,
+   "PhysicalUnit": "ColorComponent",
+   "Color": "0.254,0.117,17.9"
+  },
+  "ColorAdd_RM": {
+   "Pretty": "Pink",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.RGB",
+   "MainAttribute": null,
+   "PhysicalUnit": "ColorComponent",
+   "Color": "0.403,0.200,24.9"
+  },
+  "ColorAdd_W": {
+   "Pretty": "White",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.RGB",
+   "MainAttribute": null,
+   "PhysicalUnit": "ColorComponent",
+   "Color": "0.313,0.329,100.0"
+  },
+  "ColorAdd_WW": {
+   "Pretty": "WW",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.RGB",
+   "MainAttribute": null,
+   "PhysicalUnit": "ColorComponent",
+   "Color": "0.319,0.340,99.3"
+  },
+  "ColorAdd_CW": {
+   "Pretty": "CW",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.RGB",
+   "MainAttribute": null,
+   "PhysicalUnit": "ColorComponent",
+   "Color": "0.306,0.329,97.9"
+  },
+  "ColorAdd_UV": {
+   "Pretty": "UV",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.RGB",
+   "MainAttribute": null,
+   "PhysicalUnit": "ColorComponent",
+   "Color": "0.176,0.005,0.6"
+  },
+  "ColorSub_R": {
+   "Pretty": "R",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.RGB",
+   "MainAttribute": null,
+   "PhysicalUnit": "ColorComponent",
+   "Color": "0.64,0.33,21.3"
+  },
+  "ColorSub_G": {
+   "Pretty": "G",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.RGB",
+   "MainAttribute": null,
+   "PhysicalUnit": "ColorComponent",
+   "Color": "0.3,0.6,71.5"
+  },
+  "ColorSub_B": {
+   "Pretty": "B",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.RGB",
+   "MainAttribute": null,
+   "PhysicalUnit": "ColorComponent",
+   "Color": "0.15,0.06,7.2"
+  },
+  "ColorSub_C": {
+   "Pretty": "C",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.RGB",
+   "MainAttribute": null,
+   "PhysicalUnit": "ColorComponent",
+   "Color": "0.225,0.329,78.7"
+  },
+  "ColorSub_M": {
+   "Pretty": "M",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.RGB",
+   "MainAttribute": null,
+   "PhysicalUnit": "ColorComponent",
+   "Color": "0.321,0.154,28.5"
+  },
+  "ColorSub_Y": {
+   "Pretty": "Y",
+   "ActivationGroup": "ColorRGB",
+   "Feature": "Color.RGB",
+   "MainAttribute": null,
+   "PhysicalUnit": "ColorComponent",
+   "Color": "0.419,0.505,92.8"
+  },
+  "ColorMacro(n)": {
+   "Pretty": "Color Macro(n)",
+   "ActivationGroup": null,
+   "Feature": "Color.RGB",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ColorMacro(n)Rate": {
+   "Pretty": "Color Macro(n) Rate",
+   "ActivationGroup": null,
+   "Feature": "Color.RGB",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "CTO": {
+   "Pretty": "CTO",
+   "ActivationGroup": null,
+   "Feature": "Color.Color",
+   "MainAttribute": null,
+   "PhysicalUnit": "Temperature",
+   "Color": null
+  },
+  "CTC": {
+   "Pretty": "CTC",
+   "ActivationGroup": null,
+   "Feature": "Color.Color",
+   "MainAttribute": null,
+   "PhysicalUnit": "Temperature",
+   "Color": null
+  },
+  "CTB": {
+   "Pretty": "CTB",
+   "ActivationGroup": null,
+   "Feature": "Color.Color",
+   "MainAttribute": null,
+   "PhysicalUnit": "Temperature",
+   "Color": null
+  },
+  "Tint": {
+   "Pretty": "Tint",
+   "ActivationGroup": null,
+   "Feature": "Color.Color",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "HSB_Hue": {
+   "Pretty": "H",
+   "ActivationGroup": "ColorHSB",
+   "Feature": "Color.HSB",
+   "MainAttribute": null,
+   "PhysicalUnit": "Angle",
+   "Color": null
+  },
+  "HSB_Saturation": {
+   "Pretty": "S",
+   "ActivationGroup": "ColorHSB",
+   "Feature": "Color.HSB",
+   "MainAttribute": null,
+   "PhysicalUnit": "Percent",
+   "Color": null
+  },
+  "HSB_Brightness": {
+   "Pretty": "B",
+   "ActivationGroup": "ColorHSB",
+   "Feature": "Color.HSB",
+   "MainAttribute": null,
+   "PhysicalUnit": "Percent",
+   "Color": null
+  },
+  "HSB_Quality": {
+   "Pretty": "Q",
+   "ActivationGroup": "ColorHSB",
+   "Feature": "Color.HSB",
+   "MainAttribute": null,
+   "PhysicalUnit": "Percent",
+   "Color": null
+  },
+  "CIE_X": {
+   "Pretty": "X",
+   "ActivationGroup": "ColorCIE",
+   "Feature": "Color.CIE",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "CIE_Y": {
+   "Pretty": "Y",
+   "ActivationGroup": "ColorCIE",
+   "Feature": "Color.CIE",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "CIE_Brightness": {
+   "Pretty": "B",
+   "ActivationGroup": "ColorCIE",
+   "Feature": "Color.CIE",
+   "MainAttribute": null,
+   "PhysicalUnit": "Percent",
+   "Color": null
+  },
+  "ColorRGB_Red": {
+   "Pretty": "R",
+   "ActivationGroup": "ColorIndirect",
+   "Feature": "Color.Indirect",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ColorRGB_Green": {
+   "Pretty": "G",
+   "ActivationGroup": "ColorIndirect",
+   "Feature": "Color.Indirect",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ColorRGB_Blue": {
+   "Pretty": "B",
+   "ActivationGroup": "ColorIndirect",
+   "Feature": "Color.Indirect",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ColorRGB_Cyan": {
+   "Pretty": "C",
+   "ActivationGroup": "ColorIndirect",
+   "Feature": "Color.Indirect",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ColorRGB_Magenta": {
+   "Pretty": "M",
+   "ActivationGroup": "ColorIndirect",
+   "Feature": "Color.Indirect",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ColorRGB_Yellow": {
+   "Pretty": "Y",
+   "ActivationGroup": "ColorIndirect",
+   "Feature": "Color.Indirect",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ColorRGB_Quality": {
+   "Pretty": "Q",
+   "ActivationGroup": "ColorIndirect",
+   "Feature": "Color.Indirect",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "VideoBoost_R": {
+   "Pretty": "Boost R",
+   "ActivationGroup": null,
+   "Feature": "Color.ColorCorrection",
+   "MainAttribute": null,
+   "PhysicalUnit": "None",
+   "Color": "0.64,0.33,21.3"
+  },
+  "VideoBoost_G": {
+   "Pretty": "Boost G",
+   "ActivationGroup": null,
+   "Feature": "Color.ColorCorrection",
+   "MainAttribute": null,
+   "PhysicalUnit": "None",
+   "Color": "0.3,0.6,71.5"
+  },
+  "VideoBoost_B": {
+   "Pretty": "Boost B",
+   "ActivationGroup": null,
+   "Feature": "Color.ColorCorrection",
+   "MainAttribute": null,
+   "PhysicalUnit": "None",
+   "Color": "0.15,0.06,7.2"
+  },
+  "VideoHueShift": {
+   "Pretty": "Hue Shift",
+   "ActivationGroup": null,
+   "Feature": "Color.HSBC_Shift",
+   "MainAttribute": null,
+   "PhysicalUnit": "Angle",
+   "Color": null
+  },
+  "VideoSaturation": {
+   "Pretty": "S",
+   "ActivationGroup": null,
+   "Feature": "Color.HSBC_Shift",
+   "MainAttribute": null,
+   "PhysicalUnit": "Percent",
+   "Color": null
+  },
+  "VideoBrightness": {
+   "Pretty": "B",
+   "ActivationGroup": null,
+   "Feature": "Color.HSBC_Shift",
+   "MainAttribute": null,
+   "PhysicalUnit": "Percent",
+   "Color": null
+  },
+  "VideoContrast": {
+   "Pretty": "C",
+   "ActivationGroup": null,
+   "Feature": "Color.HSBC_Shift",
+   "MainAttribute": null,
+   "PhysicalUnit": "Percent",
+   "Color": null
+  },
+  "VideoKeyColor_R": {
+   "Pretty": "R",
+   "ActivationGroup": null,
+   "Feature": "Color.ColorKey",
+   "MainAttribute": null,
+   "PhysicalUnit": "None",
+   "Color": "0.64,0.33,21.3"
+  },
+  "VideoKeyColor_G": {
+   "Pretty": "G",
+   "ActivationGroup": null,
+   "Feature": "Color.ColorKey",
+   "MainAttribute": null,
+   "PhysicalUnit": "None",
+   "Color": "0.3,0.6,71.5"
+  },
+  "VideoColorKey_B": {
+   "Pretty": "B",
+   "ActivationGroup": null,
+   "Feature": "Color.ColorKey",
+   "MainAttribute": null,
+   "PhysicalUnit": "None",
+   "Color": "0.15,0.06,7.2"
+  },
+  "VideoKeyIntensity": {
+   "Pretty": "Intensity",
+   "ActivationGroup": null,
+   "Feature": "Color.ColorKey",
+   "MainAttribute": null,
+   "PhysicalUnit": "Percent",
+   "Color": null
+  },
+  "VideoKeyTolerance": {
+   "Pretty": "Tolerance",
+   "ActivationGroup": null,
+   "Feature": "Color.ColorKey",
+   "MainAttribute": null,
+   "PhysicalUnit": "None",
+   "Color": null
+  },
+  "StrobeDuration": {
+   "Pretty": "Strobe Duration",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": null,
+   "PhysicalUnit": "Time",
+   "Color": null
+  },
+  "StrobeRate": {
+   "Pretty": "Strobe Rate",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "StrobeFrequency": {
+   "Pretty": "Strobe Frequency",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": null,
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "StrobeModeShutter": {
+   "Pretty": "StrobeM Shutter",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "StrobeModeStrobe": {
+   "Pretty": "StrobeM Strobe",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "StrobeModeShutter",
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "StrobeModePulse": {
+   "Pretty": "StrobeM Pulse",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "StrobeModeShutter",
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "StrobeModePulseOpen": {
+   "Pretty": "StrobeM Pulse Open",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "StrobeModeShutter",
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "StrobeModePulseClose": {
+   "Pretty": "StrobeM Pulse Close",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "StrobeModeShutter",
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "StrobeModeRandom": {
+   "Pretty": "StrobeM Random",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "StrobeModeShutter",
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "StrobeModeRandomPulse": {
+   "Pretty": "StrobeM Random Pulse",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "StrobeModeShutter",
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "StrobeModeRandomPulseOpen": {
+   "Pretty": "StrobeM Random Pulse Open",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "StrobeModeShutter",
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "StrobeModeRandomPulseClose": {
+   "Pretty": "StrobeM Random Pulse Close",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "StrobeModeShutter",
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "StrobeModeEffect": {
+   "Pretty": "StrobeM Effect",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "StrobeModeShutter",
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Shutter(n)": {
+   "Pretty": "Sh(n)",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Shutter(n)Strobe": {
+   "Pretty": "Strobe(n)",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "Shutter(n)",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "Shutter(n)StrobePulse": {
+   "Pretty": "Pulse(n)",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "Shutter(n)",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "Shutter(n)StrobePulseClose": {
+   "Pretty": "Pulse Close(n)",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "Shutter(n)",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "Shutter(n)StrobePulseOpen": {
+   "Pretty": "Pulse Open(n)",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "Shutter(n)",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "Shutter(n)StrobeRandom": {
+   "Pretty": "Random(n)",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "Shutter(n)",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "Shutter(n)StrobeRandomPulse": {
+   "Pretty": "Random Pulse(n)",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "Shutter(n)",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "Shutter(n)StrobeRandomPulseClose": {
+   "Pretty": "Random Pulse Close(n)",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "Shutter(n)",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "Shutter(n)StrobeRandomPulseOpen": {
+   "Pretty": "Random Pulse Open(n)",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "Shutter(n)",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "Shutter(n)StrobeEffect": {
+   "Pretty": "Effect(n)",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "Shutter(n)",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "Iris": {
+   "Pretty": "Iris",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "IrisStrobe": {
+   "Pretty": "Strobe",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "Iris",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "IrisStrobeRandom": {
+   "Pretty": "Random Strobe",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "Iris",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "IrisPulseClose": {
+   "Pretty": "Pulse Close",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "Iris",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "IrisPulseOpen": {
+   "Pretty": "Pulse Open",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "Iris",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "IrisRandomPulseClose": {
+   "Pretty": "Random Pulse Close",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "Iris",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "IrisRandomPulseOpen": {
+   "Pretty": "Random Pulse Open",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "Iris",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "Frost(n)": {
+   "Pretty": "Frost(n)",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Frost(n)PulseOpen": {
+   "Pretty": "Pulse Open (n)",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "Frost(n)",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "Frost(n)PulseClose": {
+   "Pretty": "Pulse Close (n)",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "Frost(n)",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "Frost(n)Ramp": {
+   "Pretty": "Ramp (n)",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "Frost(n)",
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "Prism(n)": {
+   "Pretty": "Prism(n)",
+   "ActivationGroup": "Prism",
+   "Feature": "Beam.Beam",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Prism(n)SelectSpin": {
+   "Pretty": "Select Spin(n)",
+   "ActivationGroup": "Prism",
+   "Feature": "Beam.Beam",
+   "MainAttribute": "Prism(n)",
+   "PhysicalUnit": "AngularSpeed",
+   "Color": null
+  },
+  "Prism(n)Macro": {
+   "Pretty": "Prism(n) Macro",
+   "ActivationGroup": "Prism",
+   "Feature": "Beam.Beam",
+   "MainAttribute": "Prism(n)",
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Prism(n)Pos": {
+   "Pretty": "Prism(n) Pos",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": null,
+   "PhysicalUnit": "AngularSpeed",
+   "Color": null
+  },
+  "Prism(n)PosRotate": {
+   "Pretty": "Rotate(n)",
+   "ActivationGroup": "Prism",
+   "Feature": "Beam.Beam",
+   "MainAttribute": "Prism(n)Pos",
+   "PhysicalUnit": "AngularSpeed",
+   "Color": null
+  },
+  "Effects(n)": {
+   "Pretty": "FX(n)",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Effects(n)Rate": {
+   "Pretty": "FX(n) Rate",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": null,
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "Effects(n)Fade": {
+   "Pretty": "FX(n) Fade",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Effects(n)Adjust(m)": {
+   "Pretty": "FX(n) Adjust(m)",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Effects(n)Pos": {
+   "Pretty": "FX(n) Pos",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": null,
+   "PhysicalUnit": "Angle",
+   "Color": null
+  },
+  "Effects(n)PosRotate": {
+   "Pretty": "FX(n) Rotate",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": "Effects(n)Pos",
+   "PhysicalUnit": "AngularSpeed",
+   "Color": null
+  },
+  "EffectsSync": {
+   "Pretty": "FX Sync",
+   "ActivationGroup": null,
+   "Feature": "Beam.Beam",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "BeamShaper": {
+   "Pretty": "Beam Shaper",
+   "ActivationGroup": "BeamShaper",
+   "Feature": "Beam.Beam",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "BeamShaperMacro": {
+   "Pretty": "Beam Shaper Macro",
+   "ActivationGroup": "BeamShaper",
+   "Feature": "Beam.Beam",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "BeamShaperPos": {
+   "Pretty": "Beam Shaper &lt;&gt;",
+   "ActivationGroup": "BeamShaper",
+   "Feature": "Beam.Beam",
+   "MainAttribute": null,
+   "PhysicalUnit": "Angle",
+   "Color": null
+  },
+  "BeamShaperPosRotate": {
+   "Pretty": "Beam Shaper Rotate",
+   "ActivationGroup": "BeamShaper",
+   "Feature": "Beam.Beam",
+   "MainAttribute": null,
+   "PhysicalUnit": "AngularSpeed",
+   "Color": null
+  },
+  "Zoom": {
+   "Pretty": "Zoom",
+   "ActivationGroup": null,
+   "Feature": "Focus.Focus",
+   "MainAttribute": null,
+   "PhysicalUnit": "Angle",
+   "Color": null
+  },
+  "ZoomModeSpot": {
+   "Pretty": "Zoom Spot",
+   "ActivationGroup": null,
+   "Feature": "Focus.Focus",
+   "MainAttribute": null,
+   "PhysicalUnit": "Angle",
+   "Color": null
+  },
+  "ZoomModeBeam": {
+   "Pretty": "Zoom Beam",
+   "ActivationGroup": null,
+   "Feature": "Focus.Focus",
+   "MainAttribute": null,
+   "PhysicalUnit": "Angle",
+   "Color": null
+  },
+  "DigitalZoom": {
+   "Pretty": "DZoom",
+   "ActivationGroup": null,
+   "Feature": "Focus.Focus",
+   "MainAttribute": null,
+   "PhysicalUnit": "Angle",
+   "Color": null
+  },
+  "Focus(n)": {
+   "Pretty": "Focus(n)",
+   "ActivationGroup": null,
+   "Feature": "Focus.Focus",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Focus(n)Adjust": {
+   "Pretty": "Focus(n) Adjust",
+   "ActivationGroup": null,
+   "Feature": "Focus.Focus",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Focus(n)Distance": {
+   "Pretty": "Focus(n) Distance",
+   "ActivationGroup": null,
+   "Feature": "Focus.Focus",
+   "MainAttribute": null,
+   "PhysicalUnit": "Length",
+   "Color": null
+  },
+  "Control(n)": {
+   "Pretty": "Ctrl(n)",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "DimmerMode": {
+   "Pretty": "Dim Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "DimmerCurve": {
+   "Pretty": "Dim Curve",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "BlackoutMode": {
+   "Pretty": "Blackout Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "LEDFrequency": {
+   "Pretty": "LED Frequency",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": "Frequency",
+   "Color": null
+  },
+  "LEDZoneMode": {
+   "Pretty": "LED Zone Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "PixelMode": {
+   "Pretty": "Pixel Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "PanMode": {
+   "Pretty": "Pan Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "TiltMode": {
+   "Pretty": "Tilt Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "PanTiltMode": {
+   "Pretty": "PanTilt Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "PositionModes": {
+   "Pretty": "Pos Modes",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Gobo(n)WheelMode": {
+   "Pretty": "G(n) Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "GoboWheelShortcutMode": {
+   "Pretty": "Gobo Shortcut Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "AnimationWheel(n)Mode": {
+   "Pretty": "Anim Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "AnimationWheelShortcutMode": {
+   "Pretty": "Anim Shortcut Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Color(n)Mode": {
+   "Pretty": "C(n) Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ColorWheelShortcutMode": {
+   "Pretty": "Color Wheel Shortcut Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "CyanMode": {
+   "Pretty": "Cyan Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "MagentaMode": {
+   "Pretty": "Magenta Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "YellowMode": {
+   "Pretty": "Yellow Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ColorMixMode": {
+   "Pretty": "Color Mix Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ChromaticMode": {
+   "Pretty": "Chroma Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ColorCalibrationMode": {
+   "Pretty": "CCalib Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ColorConsistency": {
+   "Pretty": "Color consistency",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ColorControl": {
+   "Pretty": "Color Ctrl",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ColorModelMode": {
+   "Pretty": "ColorModel",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ColorSettingsReset": {
+   "Pretty": "Color Ctrl Rst",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ColorUniformity": {
+   "Pretty": "ColorUniform",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "CRIMode": {
+   "Pretty": "CRI Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "CustomColor": {
+   "Pretty": "Custom Color",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "UVStability": {
+   "Pretty": "UV Stab",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "WaveLengthCorrection": {
+   "Pretty": "WaveLength",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "WhiteCount": {
+   "Pretty": "White Count",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "StrobeMode": {
+   "Pretty": "Strobe Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ZoomMode": {
+   "Pretty": "Zoom Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "FocusMode": {
+   "Pretty": "Focus Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "IrisMode": {
+   "Pretty": "Iris Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "FanMode": {
+   "Pretty": "Fan Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "FollowSpotMode": {
+   "Pretty": "FollowSpot Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "BeamEffectIndexRotateMode": {
+   "Pretty": "Beam Effect Index Rotate Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "IntensityMSpeed": {
+   "Pretty": "Intensity MSpeed",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "PositionMSpeed": {
+   "Pretty": "Pos MSpeed",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ColorMixMSpeed": {
+   "Pretty": "Color Mix MSpeed",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ColorWheelSelectMSpeed": {
+   "Pretty": "Color Wheel Select MSpeed",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "GoboWheel(n)MSpeed": {
+   "Pretty": "Gobo Wheel(n) MSpeed",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "IrisMSpeed": {
+   "Pretty": "Iris MSpeed",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Prism(n)MSpeed": {
+   "Pretty": "Prism(n) MSpeed",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "FocusMSpeed": {
+   "Pretty": "Focus MSpeed",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Frost(n)MSpeed": {
+   "Pretty": "Frost(n) MSpeed",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ZoomMSpeed": {
+   "Pretty": "Zoom MSpeed",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "FrameMSpeed": {
+   "Pretty": "Frame MSpeed",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "GlobalMSpeed": {
+   "Pretty": "Global MSpeed",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ReflectorAdjust": {
+   "Pretty": "Reflector Adj",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "FixtureGlobalReset": {
+   "Pretty": "Fixture Global Reset",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "DimmerReset": {
+   "Pretty": "Dimmer Reset",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ShutterReset": {
+   "Pretty": "Shutter Reset",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "BeamReset": {
+   "Pretty": "Beam Reset",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ColorMixReset": {
+   "Pretty": "Color Mix Reset",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ColorWheelReset": {
+   "Pretty": "Color Wheel Reset",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "FocusReset": {
+   "Pretty": "Focus Reset",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "FrameReset": {
+   "Pretty": "Frame Reset",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "GoboWheelReset": {
+   "Pretty": "G Reset",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "IntensityReset": {
+   "Pretty": "Intensity Reset",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "IrisReset": {
+   "Pretty": "Iris Reset",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "PositionReset": {
+   "Pretty": "Pos Reset",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "PanReset": {
+   "Pretty": "Pan Reset",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "TiltReset": {
+   "Pretty": "Tilt Reset",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ZoomReset": {
+   "Pretty": "Zoom Reset",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "CTBReset": {
+   "Pretty": "CTB Reset",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "CTOReset": {
+   "Pretty": "CTO Reset",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "CTCReset": {
+   "Pretty": "CTC Reset",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "AnimationSystemReset": {
+   "Pretty": "Anim Sytem Reset",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "FixtureCalibrationReset": {
+   "Pretty": "Fixture Calibration Reset",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Function": {
+   "Pretty": "Function",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "LampControl": {
+   "Pretty": "Lamp Ctrl",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "DisplayIntensity": {
+   "Pretty": "Display Int",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "DMXInput": {
+   "Pretty": "DMX Input",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "NoFeature": {
+   "Pretty": "NoFeature",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Dummy": {
+   "Pretty": "Dummy",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Blower(n)": {
+   "Pretty": "Blower(n)",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Fan(n)": {
+   "Pretty": "Fan(n)",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Fog(n)": {
+   "Pretty": "Fog(n)",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Haze(n)": {
+   "Pretty": "Haze(n)",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "LampPowerMode": {
+   "Pretty": "Lamp Power Mode",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Fans": {
+   "Pretty": "Fans",
+   "ActivationGroup": null,
+   "Feature": "Control.Control",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Blade(n)A": {
+   "Pretty": "Blade(n)A",
+   "ActivationGroup": "Shaper",
+   "Feature": "Shapers.Shapers",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Blade(n)B": {
+   "Pretty": "Blade(n)B",
+   "ActivationGroup": "Shaper",
+   "Feature": "Shapers.Shapers",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "Blade(n)Rot": {
+   "Pretty": "Blade(n) Rot",
+   "ActivationGroup": "Shaper",
+   "Feature": "Shapers.Shapers",
+   "MainAttribute": null,
+   "PhysicalUnit": "Angle",
+   "Color": null
+  },
+  "ShaperRot": {
+   "Pretty": "Shaper Rot",
+   "ActivationGroup": "Shaper",
+   "Feature": "Shapers.Shapers",
+   "MainAttribute": null,
+   "PhysicalUnit": "Angle",
+   "Color": null
+  },
+  "ShaperMacros": {
+   "Pretty": "Shaper Macros",
+   "ActivationGroup": null,
+   "Feature": "Shapers.Shapers",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "ShaperMacrosSpeed": {
+   "Pretty": "Shaper Macros Speed",
+   "ActivationGroup": null,
+   "Feature": "Shapers.Shapers",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "BladeSoft(n)A": {
+   "Pretty": "BladeS(n)A",
+   "ActivationGroup": null,
+   "Feature": "Shapers.Shapers",
+   "MainAttribute": null,
+   "PhysicalUnit": "None",
+   "Color": null
+  },
+  "BladeSoft(n)B": {
+   "Pretty": "BladeS(n)B",
+   "ActivationGroup": null,
+   "Feature": "Shapers.Shapers",
+   "MainAttribute": null,
+   "PhysicalUnit": "None",
+   "Color": null
+  },
+  "KeyStone(n)A": {
+   "Pretty": "KS(n)A",
+   "ActivationGroup": null,
+   "Feature": "Shapers.Shapers",
+   "MainAttribute": null,
+   "PhysicalUnit": "None",
+   "Color": null
+  },
+  "KeyStone(n)B": {
+   "Pretty": "KS(n)B",
+   "ActivationGroup": null,
+   "Feature": "Shapers.Shapers",
+   "MainAttribute": null,
+   "PhysicalUnit": "None",
+   "Color": null
+  },
+  "Video": {
+   "Pretty": "Video",
+   "ActivationGroup": null,
+   "Feature": "Video.Video",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "VideoEffect(n)Type": {
+   "Pretty": "Video Effect(n) Type",
+   "ActivationGroup": null,
+   "Feature": "Video.Video",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "VideoEffect(n)Parameter(m)": {
+   "Pretty": "Video Effect(n) Parameter(m)",
+   "ActivationGroup": null,
+   "Feature": "Video.Video",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "VideoCamera(n)": {
+   "Pretty": "Video Camera(n)",
+   "ActivationGroup": null,
+   "Feature": "Video.Video",
+   "MainAttribute": null,
+   "PhysicalUnit": null,
+   "Color": null
+  },
+  "FieldOfView": {
+   "Pretty": "FOV",
+   "ActivationGroup": null,
+   "Feature": "Video.Video",
+   "MainAttribute": null,
+   "PhysicalUnit": "Angle",
+   "Color": null
+  },
+  "InputSource": {
+   "Pretty": "ISrc",
+   "ActivationGroup": null,
+   "Feature": "Video.Video",
+   "MainAttribute": null,
+   "PhysicalUnit": "None",
+   "Color": null
+  },
+  "VideoBlendMode": {
+   "Pretty": "BlendMode",
+   "ActivationGroup": null,
+   "Feature": "Video.Video",
+   "MainAttribute": null,
+   "PhysicalUnit": "None",
+   "Color": null
+  },
+  "VideoSoundVolume(n)": {
+   "Pretty": "Volume(n)",
+   "ActivationGroup": null,
+   "Feature": "Video.Video",
+   "MainAttribute": null,
+   "PhysicalUnit": "Percent",
+   "Color": null
+  }
+ }
+}

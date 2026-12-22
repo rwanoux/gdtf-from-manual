@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: clf-f2fc
+expected_outcome: |
+  A packaged Cameo@F2 FC@....gdtf (CLF2FC is Cameo's item number) that passes gdtf.py check: dimensions from the 2D drawing, every DMX mode of the newest DMX chart (manual D003139 REV 09, 11 modes), emitters from the datasheet, beam angles and flux from the photometric measurements, connectors as WiringObjects, a 3D model following the drawing and photos, and a NOTES.md in French listing sources (with pages), derived values and hypotheses.
+context:
+  scaffold_script: place-files.sh

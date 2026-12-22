@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: showtec-spectral-pc1800z
+expected_outcome: |
+  A packaged Showtec@...@....gdtf that passes gdtf.py check, built with the pc_fresnel family (or a justified one): every DMX mode of the French manual with its channel ranges, RGBW emitters, the motorised zoom range, IP65 power and data connectors as WiringObjects, a 3D model whose proportions follow the photo and the manual's dimensions, and a NOTES.md in French listing sources (with pages), derived values and hypotheses.
+context:
+  scaffold_script: place-files.sh
