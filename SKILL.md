@@ -112,11 +112,7 @@ génériques à remplacer.
 | `wheels.py` | roues et macros couleur |
 | `parts.py` | maillages : la famille, puis des pièces sur mesure si les photos le demandent |
 
-Méthodes de calcul (couleurs CIE des émetteurs, macros, flux depuis des lux, field angle) :
-`references/colour-and-photometry.md`. Le dossier `examples/infinity-iw-1240/fixture/` est
-un projet complet et réel (lyre wash à 12 pixels, 4 modes, macros, roue virtuelle,
-connectique détaillée) : lis-le dès qu'un cas n'est pas couvert par le gabarit.
-Regarde aussi les autres projets de `examples/`, s'il y en a.
+Méthodes de calcul (couleurs CIE des émetteurs, macros, flux depuis des lux, field angle) : references/colour-and-photometry.md. Regarde les projets disponibles dans examples/, s’il y en a, lorsqu’un cas n’est pas couvert par le gabarit.
 
 ### 6. Modéliser et comparer aux photos
 
